@@ -40,3 +40,12 @@ The final steps were to create the about page, the splash page, and finally the 
 
 ## Hosting   
 The WCDB is hosted using the free GitHub Pages hosting service. A GitHub repository was created using specific naming conventions. When combined with a free URL generated using a website called Namecheap, this service allows us to host the site directly from the repository. Each page of the site is simply stored in a properly-named HTML document on the master branch of the repository. Site images are also stored on the repository.
+
+## Getting An Upgrade: The Addition of Bootstrap Implementation   
+The initial build of the Webcomic Database was rather stylistically inconsistent, minimalist without being particularly stylish, and generally just not a very attractive set of webpages. Heavy modifications were necessary, and to this end we enlisted the help of a set of external stylesheets collectively referred to as Bootstrap. Bootstrap's modern, minimalism-favoring design made it a boon for us in the design process, allowing us to clean things up immensely. 
+
+First to go was the old navbar - having simply been a default HTML borderless table, it looked like little more than a set of links at the top of every page; indeed, there was very little that distinguished it from the rest of the page. The use of Bootstrap, however, allowed for the inclusion of a dedicated navbar object with clean, attractive links. The fact that the navbar was now, in fact, a bar also allowed us to relocate the Random Page button up to the top, thus clearing up another inconsistency.
+
+The next step was to clean up the jumbled mess of webpages. The background colors, once all over the place, were unified at white, which meshed nicely with the new navbar. Old font formatting was cleared, allowing Bootstrap's native font styles to shine through. Finally, a very simple yet effective change was the inclusion of a dedicated page header division. Effectively, all this did was add some spacing and a faint line between the page header and the rest of the page. The effect on the overall look of the page, however, is staggering; pages now feel much more organized.
+
+It's worth noting that while these changes were made, a few non-Bootstrap-related style changes were implemented as well. In particular, the About page was made much more cohesive, and the table pages added borders to gain a more organized feel. Speaking of the tables, another important feature added at this time was...
